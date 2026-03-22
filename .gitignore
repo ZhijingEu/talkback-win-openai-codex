@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+
+.codex/.codex-log
+.codex/tts/exec_transcript.log
+.codex/tts/last_message.txt
+.codex/tts/last_session.txt
+.codex/tts/tts_debug.txt
+.codex/tts/tts_error.log
+.codex/tts/wrapper_state.json
+.codex/tts/sessions.json
+.codex/tts/sessions/
+
+AGENTS.md
